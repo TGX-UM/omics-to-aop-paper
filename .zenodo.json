@@ -3,12 +3,12 @@
   "upload_type": "dataset",
   "description": "Analysis code, frozen molAOP Builder inputs (2026-07-23) and derived results for the AOP 472 case study mapping per-condition differential expression from ciPTEC cells exposed to cisplatin, carboplatin or oxaliplatin onto Key Events with the molAOP Builder and Analyser. Includes Analyser result tables, manuscript tables, the scripts that draw the figures, and an independent re-computation of the over-representation results. Input differential-expression tables are not included; raw data are in BioStudies S-ONTX72, S-ONTX73 and S-ONTX74.",
   "creators": [
-    {"name": "Lodhi, Saad", "affiliation": "Maastricht University"},
+    {"name": "Lodhi, Saad", "affiliation": "Maastricht University", "orcid": "0009-0007-8645-2401"},
     {"name": "Boereboom, Floor", "affiliation": "Maastricht University"},
-    {"name": "Barnes, Devon A.", "affiliation": "Utrecht University"},
-    {"name": "Caiment, Florian", "affiliation": "Maastricht University"},
-    {"name": "de Kok, Theo", "affiliation": "Maastricht University"},
-    {"name": "Jennen, Danyel", "affiliation": "Maastricht University"},
+    {"name": "Barnes, Devon A.", "affiliation": "Utrecht University", "orcid": "0000-0003-2037-2824"},
+    {"name": "Caiment, Florian", "affiliation": "Maastricht University", "orcid": "0000-0002-3325-0466"},
+    {"name": "de Kok, Theo", "affiliation": "Maastricht University", "orcid": "0000-0003-2102-3626"},
+    {"name": "Jennen, Danyel", "affiliation": "Maastricht University", "orcid": "0000-0002-8618-2487"},
     {"name": "Martens, Marvin", "affiliation": "Maastricht University", "orcid": "0000-0003-2230-0840"}
   ],
   "license": "cc-by-4.0",

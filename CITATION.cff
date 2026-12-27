@@ -5,16 +5,21 @@ type: dataset
 authors:
   - family-names: Lodhi
     given-names: Saad
+    orcid: "https://orcid.org/0009-0007-8645-2401"
   - family-names: Boereboom
     given-names: Floor
   - family-names: Barnes
     given-names: Devon A.
+    orcid: "https://orcid.org/0000-0003-2037-2824"
   - family-names: Caiment
     given-names: Florian
+    orcid: "https://orcid.org/0000-0002-3325-0466"
   - family-names: de Kok
     given-names: Theo
+    orcid: "https://orcid.org/0000-0003-2102-3626"
   - family-names: Jennen
     given-names: Danyel
+    orcid: "https://orcid.org/0000-0002-8618-2487"
   - family-names: Martens
     given-names: Marvin
     orcid: "https://orcid.org/0000-0003-2230-0840"
