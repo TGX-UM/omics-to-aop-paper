@@ -1,0 +1,723 @@
+KE_ID,KE_Title,Gene_Symbol,Condition,log2FC,significant
+KE:149,"Increase, Inflammation",CD40,Carboplatin 72h,-0.761926556003574,True
+KE:149,"Increase, Inflammation",COL1A1,Carboplatin 72h,-2.02341475482268,True
+KE:149,"Increase, Inflammation",COL1A1,Oxaliplatin 72h,-3.02664611502913,True
+KE:149,"Increase, Inflammation",COL1A2,Carboplatin 72h,-3.21383669421292,True
+KE:149,"Increase, Inflammation",COL1A2,Cisplatin 48h,-1.86060309803454,True
+KE:149,"Increase, Inflammation",COL1A2,Oxaliplatin 48h,-2.58395846031734,True
+KE:149,"Increase, Inflammation",COL1A2,Oxaliplatin 72h,-3.9408840883135,True
+KE:149,"Increase, Inflammation",CSF2,Cisplatin 24h,0.796771315106887,True
+KE:149,"Increase, Inflammation",CSF2,Cisplatin 48h,1.10508678869363,True
+KE:149,"Increase, Inflammation",CXCL1,Cisplatin 48h,1.42367277498828,True
+KE:149,"Increase, Inflammation",CXCL2,Carboplatin 48h,1.62365294228427,True
+KE:149,"Increase, Inflammation",CXCL2,Cisplatin 24h,1.61926963530867,True
+KE:149,"Increase, Inflammation",CXCL2,Cisplatin 48h,3.05476571167728,True
+KE:149,"Increase, Inflammation",CXCL2,Oxaliplatin 24h,0.979702512971066,True
+KE:149,"Increase, Inflammation",CXCL2,Oxaliplatin 48h,1.41790706452076,True
+KE:149,"Increase, Inflammation",FN1,Carboplatin 72h,-2.39503650728879,True
+KE:149,"Increase, Inflammation",FN1,Oxaliplatin 24h,-1.24139335894402,True
+KE:149,"Increase, Inflammation",FN1,Oxaliplatin 72h,-0.701958576172751,True
+KE:149,"Increase, Inflammation",IL1A,Carboplatin 48h,1.42908076373931,True
+KE:149,"Increase, Inflammation",IL1A,Cisplatin 24h,1.07307334241374,True
+KE:149,"Increase, Inflammation",IL1A,Cisplatin 48h,1.73310840673951,True
+KE:149,"Increase, Inflammation",IL1A,Oxaliplatin 24h,1.41899144966628,True
+KE:149,"Increase, Inflammation",IL1A,Oxaliplatin 48h,1.62265646828333,True
+KE:149,"Increase, Inflammation",IL1B,Carboplatin 48h,1.51841036277673,True
+KE:149,"Increase, Inflammation",IL1B,Cisplatin 24h,1.2878841719671,True
+KE:149,"Increase, Inflammation",IL1B,Cisplatin 48h,2.38084381097455,True
+KE:149,"Increase, Inflammation",IL1B,Oxaliplatin 24h,1.3856902811657,True
+KE:149,"Increase, Inflammation",IL1B,Oxaliplatin 48h,2.10411608267062,True
+KE:149,"Increase, Inflammation",IL4R,Oxaliplatin 24h,0.53857314498926,True
+KE:149,"Increase, Inflammation",IL4R,Oxaliplatin 48h,0.539538324227265,True
+KE:149,"Increase, Inflammation",LAMA5,Carboplatin 24h,-0.609024564654611,True
+KE:149,"Increase, Inflammation",LAMA5,Carboplatin 48h,-1.59756864293725,True
+KE:149,"Increase, Inflammation",LAMA5,Carboplatin 72h,-2.11655762606538,True
+KE:149,"Increase, Inflammation",LAMA5,Cisplatin 24h,-0.58491066744468,True
+KE:149,"Increase, Inflammation",LAMA5,Cisplatin 48h,-0.642863681643436,True
+KE:149,"Increase, Inflammation",LAMA5,Oxaliplatin 24h,-1.38322338990862,True
+KE:149,"Increase, Inflammation",LAMA5,Oxaliplatin 48h,-1.28559226626017,True
+KE:149,"Increase, Inflammation",LAMA5,Oxaliplatin 72h,-1.27527376898372,True
+KE:149,"Increase, Inflammation",LAMB1,Carboplatin 72h,-1.38113649894907,True
+KE:149,"Increase, Inflammation",LAMB1,Cisplatin 48h,-0.302385302780505,True
+KE:149,"Increase, Inflammation",LAMC1,Carboplatin 72h,-1.23112171067102,True
+KE:149,"Increase, Inflammation",LAMC2,Carboplatin 72h,-1.43221206987871,True
+KE:149,"Increase, Inflammation",LAMC2,Oxaliplatin 72h,-0.813290570107989,True
+KE:149,"Increase, Inflammation",TGFB1,Carboplatin 72h,-0.994494009688178,True
+KE:149,"Increase, Inflammation",TGFB1,Oxaliplatin 24h,-0.352351891556838,True
+KE:149,"Increase, Inflammation",TGFB1,Oxaliplatin 72h,-0.664450698984864,True
+KE:149,"Increase, Inflammation",THBS1,Carboplatin 48h,-0.916027878836389,True
+KE:149,"Increase, Inflammation",THBS1,Cisplatin 24h,-0.502166482235718,True
+KE:149,"Increase, Inflammation",THBS3,Carboplatin 48h,-0.89293442449239,True
+KE:149,"Increase, Inflammation",THBS3,Carboplatin 72h,-1.10125087310357,True
+KE:149,"Increase, Inflammation",THBS3,Oxaliplatin 24h,-0.530113550100976,True
+KE:149,"Increase, Inflammation",THBS3,Oxaliplatin 48h,-0.698117785709854,True
+KE:149,"Increase, Inflammation",THBS3,Oxaliplatin 72h,-0.681024503873145,True
+KE:149,"Increase, Inflammation",TNF,Cisplatin 48h,0.912814881441597,True
+KE:177,"Increase, Mitochondrial dysfunction",ATP5F1B,Carboplatin 72h,0.560841530923735,True
+KE:177,"Increase, Mitochondrial dysfunction",ATP5MF,Oxaliplatin 72h,0.534624302575602,True
+KE:177,"Increase, Mitochondrial dysfunction",ATP5PB,Oxaliplatin 72h,0.476163063476189,True
+KE:177,"Increase, Mitochondrial dysfunction",DLD,Oxaliplatin 48h,0.341081308784034,True
+KE:177,"Increase, Mitochondrial dysfunction",DLD,Oxaliplatin 72h,0.380796647558962,True
+KE:177,"Increase, Mitochondrial dysfunction",DLST,Cisplatin 24h,0.402858355625014,True
+KE:177,"Increase, Mitochondrial dysfunction",EHHADH,Carboplatin 48h,-0.972191470054676,True
+KE:177,"Increase, Mitochondrial dysfunction",EHHADH,Carboplatin 72h,-1.02355296113322,True
+KE:177,"Increase, Mitochondrial dysfunction",EHHADH,Cisplatin 48h,-0.650946594830127,True
+KE:177,"Increase, Mitochondrial dysfunction",EHHADH,Oxaliplatin 24h,-1.02068690219763,True
+KE:177,"Increase, Mitochondrial dysfunction",EHHADH,Oxaliplatin 48h,-0.988385764689486,True
+KE:177,"Increase, Mitochondrial dysfunction",GOT2,Carboplatin 72h,0.919151656553891,True
+KE:177,"Increase, Mitochondrial dysfunction",GOT2,Cisplatin 24h,0.336505993526146,True
+KE:177,"Increase, Mitochondrial dysfunction",GOT2,Cisplatin 72h,0.420867323144507,True
+KE:177,"Increase, Mitochondrial dysfunction",GOT2,Oxaliplatin 24h,0.398968346740233,True
+KE:177,"Increase, Mitochondrial dysfunction",GOT2,Oxaliplatin 48h,0.518290130191059,True
+KE:177,"Increase, Mitochondrial dysfunction",GOT2,Oxaliplatin 72h,0.701291687625894,True
+KE:177,"Increase, Mitochondrial dysfunction",HSD17B10,Oxaliplatin 48h,0.539322031693288,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH2,Cisplatin 48h,-0.47617001385679,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH2,Oxaliplatin 24h,-0.365796473408421,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH2,Oxaliplatin 48h,-0.719725015498314,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH2,Oxaliplatin 72h,-0.687978981299485,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Carboplatin 48h,1.17365460858729,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Carboplatin 72h,1.08172593338808,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Cisplatin 24h,0.530196274083812,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Cisplatin 48h,0.702453976990942,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Oxaliplatin 24h,0.949564255515287,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Oxaliplatin 48h,1.02083825479295,True
+KE:177,"Increase, Mitochondrial dysfunction",IDH3A,Oxaliplatin 72h,0.688321550064915,True
+KE:177,"Increase, Mitochondrial dysfunction",MDH2,Carboplatin 72h,0.433368643428142,True
+KE:177,"Increase, Mitochondrial dysfunction",MDH2,Oxaliplatin 72h,0.47864393902147,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFA11,Oxaliplatin 72h,0.377100590923112,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFA12,Oxaliplatin 48h,0.360467995195701,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFA6,Carboplatin 72h,0.578441485700948,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFA8,Carboplatin 72h,0.524617916471981,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFA9,Oxaliplatin 48h,0.344409841410102,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFAF4,Oxaliplatin 24h,0.700522631191414,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFAF4,Oxaliplatin 48h,0.724272471546037,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB11,Carboplatin 72h,0.580823510510797,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB2,Oxaliplatin 48h,0.431270392779164,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB8,Oxaliplatin 48h,0.444914471795958,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB9,Carboplatin 48h,0.461870078894331,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB9,Carboplatin 72h,0.541123946233927,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB9,Oxaliplatin 48h,0.574940612546933,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFB9,Oxaliplatin 72h,0.515004727757479,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFS3,Carboplatin 72h,0.83858381349344,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFS4,Oxaliplatin 72h,0.431542995985233,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFS6,Oxaliplatin 24h,0.335221177115368,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFS6,Oxaliplatin 48h,0.441553598023156,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFS6,Oxaliplatin 72h,0.494039830624982,True
+KE:177,"Increase, Mitochondrial dysfunction",NDUFV2,Cisplatin 48h,0.375521502338937,True
+KE:177,"Increase, Mitochondrial dysfunction",NUBPL,Carboplatin 24h,-1.1591085688872,True
+KE:177,"Increase, Mitochondrial dysfunction",NUBPL,Carboplatin 48h,-1.80208403323193,True
+KE:177,"Increase, Mitochondrial dysfunction",NUBPL,Carboplatin 72h,-2.77803839481177,True
+KE:177,"Increase, Mitochondrial dysfunction",NUBPL,Cisplatin 24h,-1.79067033497133,True
+KE:177,"Increase, Mitochondrial dysfunction",NUBPL,Cisplatin 48h,-0.846782508511803,True
+KE:177,"Increase, Mitochondrial dysfunction",NUBPL,Oxaliplatin 24h,-1.55589916422353,True
+KE:177,"Increase, Mitochondrial dysfunction",SDHB,Oxaliplatin 72h,0.427053559433472,True
+KE:177,"Increase, Mitochondrial dysfunction",SLC25A12,Oxaliplatin 72h,0.519076169247699,True
+KE:177,"Increase, Mitochondrial dysfunction",SLC25A13,Carboplatin 48h,-0.658186009380493,True
+KE:177,"Increase, Mitochondrial dysfunction",SLC25A13,Carboplatin 72h,-0.867932689373734,True
+KE:177,"Increase, Mitochondrial dysfunction",SUCLA2,Oxaliplatin 72h,0.522913529171595,True
+KE:177,"Increase, Mitochondrial dysfunction",SUCLG2,Carboplatin 48h,-1.01653825534172,True
+KE:177,"Increase, Mitochondrial dysfunction",SUCLG2,Carboplatin 72h,-1.41229573725259,True
+KE:177,"Increase, Mitochondrial dysfunction",SUCLG2,Oxaliplatin 24h,-0.637821030340218,True
+KE:177,"Increase, Mitochondrial dysfunction",TMEM126B,Carboplatin 72h,0.667828545318856,True
+KE:177,"Increase, Mitochondrial dysfunction",TMEM126B,Oxaliplatin 72h,0.509094579055577,True
+KE:177,"Increase, Mitochondrial dysfunction",TMEM70,Carboplatin 72h,1.08751566954047,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",ACSL1,Carboplatin 72h,-1.25234148860149,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",ACSL4,Carboplatin 72h,-1.05101029221307,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AIFM2,Carboplatin 24h,0.720077851110949,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AIFM2,Carboplatin 72h,0.902643635373139,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AIFM2,Cisplatin 24h,0.797714600501942,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AIFM2,Oxaliplatin 24h,0.812776500561942,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C1,Oxaliplatin 24h,-1.41567120234277,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C1,Oxaliplatin 48h,-2.00892329339657,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C1,Oxaliplatin 72h,-1.5378413494885,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C2,Oxaliplatin 48h,-1.81893258039647,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C3,Carboplatin 48h,-0.626844268707204,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C3,Oxaliplatin 24h,-1.00481957133527,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",AKR1C3,Oxaliplatin 48h,-0.99541736894836,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",ATG7,Carboplatin 24h,-0.512708301485474,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",ATG7,Carboplatin 48h,-1.03102543239394,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",ATG7,Carboplatin 72h,-1.53382647817242,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CBS,Carboplatin 24h,-0.488494274318258,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CBS,Carboplatin 48h,-1.15026791197025,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CBS,Carboplatin 72h,-1.48854017844289,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CBS,Oxaliplatin 24h,-0.638012436501697,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CBS,Oxaliplatin 48h,-0.643805660997993,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CBS,Oxaliplatin 72h,-0.711150631006466,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CHMP6,Carboplatin 72h,-0.910971392425131,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CISD1,Carboplatin 72h,0.467680629490693,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CP,Oxaliplatin 72h,-1.09604843020341,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",CTH,Oxaliplatin 72h,-1.07730832439136,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",DPP4,Cisplatin 24h,-0.32714019991469,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",DPP4,Oxaliplatin 24h,-0.500294250631639,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",FDFT1,Oxaliplatin 24h,-0.766610559717843,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",FTH1,Cisplatin 72h,0.785028319169741,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",FTL,Carboplatin 72h,0.705365877735609,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCH1,Carboplatin 48h,0.977562671351245,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCH1,Carboplatin 72h,1.03142093724965,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCLC,Carboplatin 48h,0.470852352070089,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCLC,Carboplatin 72h,0.66239974417165,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCLM,Carboplatin 24h,0.608221923812558,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCLM,Carboplatin 48h,0.995225031609255,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GCLM,Carboplatin 72h,1.01091679243491,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GSS,Oxaliplatin 48h,0.79098565925427,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",GSS,Oxaliplatin 72h,0.653383827208738,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",HMGCR,Oxaliplatin 24h,-0.611078401379004,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",HMOX1,Carboplatin 24h,1.0190219620948,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",HMOX1,Carboplatin 48h,1.92330971683739,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",HMOX1,Carboplatin 72h,1.84486298682421,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",HMOX1,Cisplatin 24h,0.714504871636341,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",HMOX1,Cisplatin 48h,0.936989414658889,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",NOX4,Carboplatin 48h,-1.59460274202639,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",NOX4,Carboplatin 72h,-3.0941007560467,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",NOX4,Oxaliplatin 24h,-0.999620141771994,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",NOX4,Oxaliplatin 48h,-1.02626042500222,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SAT1,Oxaliplatin 24h,0.848342053734467,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC1A5,Oxaliplatin 72h,-0.544227101270278,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC38A1,Carboplatin 72h,-0.525257595024745,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC39A14,Carboplatin 72h,-1.14563125821936,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC3A2,Carboplatin 48h,1.49028532559876,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC3A2,Carboplatin 72h,1.6723507728664,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC3A2,Cisplatin 48h,0.846679285339233,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC3A2,Oxaliplatin 24h,1.00449695393451,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC3A2,Oxaliplatin 48h,1.0854008368774,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC3A2,Oxaliplatin 72h,0.815091624920074,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",SLC40A1,Oxaliplatin 72h,-1.21456419184165,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",STEAP3,Carboplatin 72h,-1.4113883545753,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",STEAP3,Cisplatin 72h,-0.761376299140631,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",STEAP3,Oxaliplatin 72h,-0.891903569277717,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TFRC,Cisplatin 48h,0.467119777543428,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TFRC,Cisplatin 72h,0.70362755070341,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TFRC,Oxaliplatin 24h,0.330118889797154,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TFRC,Oxaliplatin 48h,0.663719716958219,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TFRC,Oxaliplatin 72h,1.08082384641017,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TP53,Carboplatin 72h,0.818678402453486,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TXNRD1,Carboplatin 24h,0.631264197606043,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TXNRD1,Carboplatin 48h,1.03298490287509,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TXNRD1,Cisplatin 24h,0.554031216384825,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TXNRD1,Cisplatin 48h,0.634684087588333,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TXNRD1,Oxaliplatin 24h,0.564980888281391,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",TXNRD1,Oxaliplatin 48h,0.546397118763141,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",VDAC2,Carboplatin 48h,0.399296704742129,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",VDAC2,Carboplatin 72h,0.52816174378788,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",VDAC2,Cisplatin 24h,0.282526177312224,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",VDAC2,Oxaliplatin 24h,0.302068085723213,True
+KE:1097,"Occurrence, renal proximal tubular necrosis",VDAC3,Carboplatin 72h,0.852389068325813,True
+KE:1115,"Increase, Reactive oxygen species",AKT1,Carboplatin 72h,-0.361241775558503,True
+KE:1115,"Increase, Reactive oxygen species",BCL2,Carboplatin 48h,-1.12719664738889,True
+KE:1115,"Increase, Reactive oxygen species",BCL2,Cisplatin 48h,-1.55538890467527,True
+KE:1115,"Increase, Reactive oxygen species",BCL2,Cisplatin 72h,-1.77358694557335,True
+KE:1115,"Increase, Reactive oxygen species",BCL2,Oxaliplatin 24h,-1.15755651044577,True
+KE:1115,"Increase, Reactive oxygen species",BCL2,Oxaliplatin 48h,-1.31355641222986,True
+KE:1115,"Increase, Reactive oxygen species",BCL2,Oxaliplatin 72h,-1.38854530200495,True
+KE:1115,"Increase, Reactive oxygen species",CAT,Carboplatin 48h,-0.727835681784542,True
+KE:1115,"Increase, Reactive oxygen species",CAT,Oxaliplatin 24h,-0.641889026606312,True
+KE:1115,"Increase, Reactive oxygen species",CAT,Oxaliplatin 48h,-0.741418145111359,True
+KE:1115,"Increase, Reactive oxygen species",CAT,Oxaliplatin 72h,-0.418273058241167,True
+KE:1115,"Increase, Reactive oxygen species",CCNE1,Carboplatin 24h,1.25059876174126,True
+KE:1115,"Increase, Reactive oxygen species",CCNE1,Carboplatin 72h,1.22712038609522,True
+KE:1115,"Increase, Reactive oxygen species",CCNE1,Cisplatin 24h,0.942167115237631,True
+KE:1115,"Increase, Reactive oxygen species",CDK2,Cisplatin 24h,0.533550073969467,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Carboplatin 24h,0.642541090550194,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Carboplatin 48h,1.21284925520875,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Carboplatin 72h,1.35081768042156,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Cisplatin 24h,0.956247767767025,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Cisplatin 48h,1.00818863842914,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Cisplatin 72h,0.758858456380815,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Oxaliplatin 24h,1.16097103565646,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Oxaliplatin 48h,1.17160901898911,True
+KE:1115,"Increase, Reactive oxygen species",CDKN1A,Oxaliplatin 72h,1.09735181800092,True
+KE:1115,"Increase, Reactive oxygen species",CHEK1,Carboplatin 72h,0.693740293987204,True
+KE:1115,"Increase, Reactive oxygen species",CXCL8,Cisplatin 24h,0.703600186851771,True
+KE:1115,"Increase, Reactive oxygen species",CXCL8,Cisplatin 48h,1.91754668855454,True
+KE:1115,"Increase, Reactive oxygen species",FOXO1,Carboplatin 48h,-0.603945380122914,True
+KE:1115,"Increase, Reactive oxygen species",FOXO1,Carboplatin 72h,-1.15021201520359,True
+KE:1115,"Increase, Reactive oxygen species",HMOX1,Carboplatin 24h,1.0190219620948,True
+KE:1115,"Increase, Reactive oxygen species",HMOX1,Carboplatin 48h,1.92330971683739,True
+KE:1115,"Increase, Reactive oxygen species",HMOX1,Carboplatin 72h,1.84486298682421,True
+KE:1115,"Increase, Reactive oxygen species",HMOX1,Cisplatin 24h,0.714504871636341,True
+KE:1115,"Increase, Reactive oxygen species",HMOX1,Cisplatin 48h,0.936989414658889,True
+KE:1115,"Increase, Reactive oxygen species",ICAM1,Carboplatin 72h,-1.17200337628697,True
+KE:1115,"Increase, Reactive oxygen species",IL1A,Carboplatin 48h,1.42908076373931,True
+KE:1115,"Increase, Reactive oxygen species",IL1A,Cisplatin 24h,1.07307334241374,True
+KE:1115,"Increase, Reactive oxygen species",IL1A,Cisplatin 48h,1.73310840673951,True
+KE:1115,"Increase, Reactive oxygen species",IL1A,Oxaliplatin 24h,1.41899144966628,True
+KE:1115,"Increase, Reactive oxygen species",IL1A,Oxaliplatin 48h,1.62265646828333,True
+KE:1115,"Increase, Reactive oxygen species",KEAP1,Carboplatin 72h,0.682938567888137,True
+KE:1115,"Increase, Reactive oxygen species",KEAP1,Cisplatin 24h,0.406071608249452,True
+KE:1115,"Increase, Reactive oxygen species",MAP2K3,Carboplatin 48h,0.587308267161753,True
+KE:1115,"Increase, Reactive oxygen species",MAP2K3,Cisplatin 24h,0.394474310519128,True
+KE:1115,"Increase, Reactive oxygen species",MAP2K3,Cisplatin 48h,0.774064173555324,True
+KE:1115,"Increase, Reactive oxygen species",MAP2K3,Oxaliplatin 24h,0.507427265840116,True
+KE:1115,"Increase, Reactive oxygen species",MAP2K3,Oxaliplatin 48h,0.618688306728984,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Carboplatin 48h,-1.29296257183898,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Carboplatin 72h,-2.62456077030608,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Cisplatin 24h,-0.58881647900068,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Cisplatin 48h,-0.499543709791569,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Cisplatin 72h,-0.56937062383914,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Oxaliplatin 24h,-0.924395147543596,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Oxaliplatin 48h,-0.634950530760495,True
+KE:1115,"Increase, Reactive oxygen species",MAP3K5,Oxaliplatin 72h,-0.827702562546879,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Carboplatin 48h,1.36899791585692,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Carboplatin 72h,1.53603352553125,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Cisplatin 24h,0.7495501119965,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Cisplatin 48h,1.21449342485783,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Cisplatin 72h,0.714439639693128,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Oxaliplatin 24h,1.42958507160962,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Oxaliplatin 48h,1.60136780111314,True
+KE:1115,"Increase, Reactive oxygen species",MDM2,Oxaliplatin 72h,1.59905925875044,True
+KE:1115,"Increase, Reactive oxygen species",NQO1,Carboplatin 48h,1.13413471939554,True
+KE:1115,"Increase, Reactive oxygen species",NQO1,Carboplatin 72h,0.800316723461398,True
+KE:1115,"Increase, Reactive oxygen species",PTGS2,Carboplatin 48h,1.02075733067634,True
+KE:1115,"Increase, Reactive oxygen species",PTGS2,Cisplatin 24h,1.11296421142864,True
+KE:1115,"Increase, Reactive oxygen species",PTGS2,Cisplatin 48h,1.60044795287035,True
+KE:1115,"Increase, Reactive oxygen species",PTGS2,Oxaliplatin 24h,0.695619681478518,True
+KE:1115,"Increase, Reactive oxygen species",RPS6KA5,Carboplatin 72h,-0.838272848206651,True
+KE:1115,"Increase, Reactive oxygen species",RPS6KA5,Oxaliplatin 72h,-0.871768921330812,True
+KE:1115,"Increase, Reactive oxygen species",TNF,Cisplatin 48h,0.912814881441597,True
+KE:1115,"Increase, Reactive oxygen species",TP53,Carboplatin 72h,0.818678402453486,True
+KE:1194,"Increase, DNA damage",ABL1,Carboplatin 72h,-0.611316011460277,True
+KE:1194,"Increase, DNA damage",AKT1,Carboplatin 72h,-0.361241775558503,True
+KE:1194,"Increase, DNA damage",ATM,Carboplatin 48h,-0.744735804418957,True
+KE:1194,"Increase, DNA damage",ATM,Carboplatin 72h,-1.12375468267607,True
+KE:1194,"Increase, DNA damage",ATM,Cisplatin 24h,-0.501751448569805,True
+KE:1194,"Increase, DNA damage",ATM,Oxaliplatin 24h,-0.577658978829788,True
+KE:1194,"Increase, DNA damage",ATRIP,Carboplatin 72h,1.0621082644447,True
+KE:1194,"Increase, DNA damage",BAX,Cisplatin 24h,0.44890354491718,True
+KE:1194,"Increase, DNA damage",BAX,Cisplatin 48h,0.514645000876841,True
+KE:1194,"Increase, DNA damage",BAX,Cisplatin 72h,0.487654576837505,True
+KE:1194,"Increase, DNA damage",BAX,Oxaliplatin 24h,0.385864908243112,True
+KE:1194,"Increase, DNA damage",BAX,Oxaliplatin 48h,0.50483924087489,True
+KE:1194,"Increase, DNA damage",BAX,Oxaliplatin 72h,0.562827588755141,True
+KE:1194,"Increase, DNA damage",BBC3,Carboplatin 48h,0.828072038100934,True
+KE:1194,"Increase, DNA damage",BBC3,Carboplatin 72h,0.775833824201561,True
+KE:1194,"Increase, DNA damage",BBC3,Cisplatin 24h,0.731810211689202,True
+KE:1194,"Increase, DNA damage",BBC3,Cisplatin 48h,0.627627489658127,True
+KE:1194,"Increase, DNA damage",BBC3,Oxaliplatin 24h,0.646790308967704,True
+KE:1194,"Increase, DNA damage",CASP8,Carboplatin 48h,0.498383561837065,True
+KE:1194,"Increase, DNA damage",CASP8,Carboplatin 72h,0.602905229519145,True
+KE:1194,"Increase, DNA damage",CCNB1,Carboplatin 48h,1.05072771485424,True
+KE:1194,"Increase, DNA damage",CCNB1,Oxaliplatin 24h,-0.684837905754909,True
+KE:1194,"Increase, DNA damage",CCNB2,Carboplatin 48h,1.65580567661844,True
+KE:1194,"Increase, DNA damage",CCNB2,Carboplatin 72h,1.94095154004708,True
+KE:1194,"Increase, DNA damage",CCNB2,Oxaliplatin 24h,-0.782494354619546,True
+KE:1194,"Increase, DNA damage",CCND2,Carboplatin 48h,-0.878672929288569,True
+KE:1194,"Increase, DNA damage",CCND3,Cisplatin 24h,0.374044359935764,True
+KE:1194,"Increase, DNA damage",CCNE1,Carboplatin 24h,1.25059876174126,True
+KE:1194,"Increase, DNA damage",CCNE1,Carboplatin 72h,1.22712038609522,True
+KE:1194,"Increase, DNA damage",CCNE1,Cisplatin 24h,0.942167115237631,True
+KE:1194,"Increase, DNA damage",CCNE2,Carboplatin 24h,1.69134727296362,True
+KE:1194,"Increase, DNA damage",CCNE2,Carboplatin 72h,1.98525164729987,True
+KE:1194,"Increase, DNA damage",CCNE2,Cisplatin 24h,1.13211994443292,True
+KE:1194,"Increase, DNA damage",CCNE2,Cisplatin 72h,-1.33983384434151,True
+KE:1194,"Increase, DNA damage",CDC25A,Carboplatin 24h,1.50698659798508,True
+KE:1194,"Increase, DNA damage",CDC25A,Carboplatin 48h,1.99828328408651,True
+KE:1194,"Increase, DNA damage",CDC25A,Carboplatin 72h,1.82382870898906,True
+KE:1194,"Increase, DNA damage",CDC25A,Cisplatin 24h,1.41384407609297,True
+KE:1194,"Increase, DNA damage",CDC25A,Oxaliplatin 24h,1.01639976524202,True
+KE:1194,"Increase, DNA damage",CDK1,Carboplatin 48h,2.86486468510479,True
+KE:1194,"Increase, DNA damage",CDK1,Carboplatin 72h,2.90094971722886,True
+KE:1194,"Increase, DNA damage",CDK2,Cisplatin 24h,0.533550073969467,True
+KE:1194,"Increase, DNA damage",CDK6,Carboplatin 72h,-1.21078187677233,True
+KE:1194,"Increase, DNA damage",CDKN1A,Carboplatin 24h,0.642541090550194,True
+KE:1194,"Increase, DNA damage",CDKN1A,Carboplatin 48h,1.21284925520875,True
+KE:1194,"Increase, DNA damage",CDKN1A,Carboplatin 72h,1.35081768042156,True
+KE:1194,"Increase, DNA damage",CDKN1A,Cisplatin 24h,0.956247767767025,True
+KE:1194,"Increase, DNA damage",CDKN1A,Cisplatin 48h,1.00818863842914,True
+KE:1194,"Increase, DNA damage",CDKN1A,Cisplatin 72h,0.758858456380815,True
+KE:1194,"Increase, DNA damage",CDKN1A,Oxaliplatin 24h,1.16097103565646,True
+KE:1194,"Increase, DNA damage",CDKN1A,Oxaliplatin 48h,1.17160901898911,True
+KE:1194,"Increase, DNA damage",CDKN1A,Oxaliplatin 72h,1.09735181800092,True
+KE:1194,"Increase, DNA damage",CDKN1B,Oxaliplatin 48h,-0.465333227158824,True
+KE:1194,"Increase, DNA damage",CDKN1B,Oxaliplatin 72h,-0.525557576288094,True
+KE:1194,"Increase, DNA damage",CHEK1,Carboplatin 72h,0.693740293987204,True
+KE:1194,"Increase, DNA damage",CYCS,Carboplatin 72h,0.849667014445464,True
+KE:1194,"Increase, DNA damage",CYCS,Oxaliplatin 48h,0.494371149301023,True
+KE:1194,"Increase, DNA damage",CYCS,Oxaliplatin 72h,0.431159783282955,True
+KE:1194,"Increase, DNA damage",DDB2,Carboplatin 72h,0.771766118861824,True
+KE:1194,"Increase, DNA damage",DDB2,Cisplatin 24h,0.541626111678639,True
+KE:1194,"Increase, DNA damage",DDB2,Cisplatin 72h,0.551031191952598,True
+KE:1194,"Increase, DNA damage",DDB2,Oxaliplatin 24h,0.506208883503198,True
+KE:1194,"Increase, DNA damage",DDB2,Oxaliplatin 72h,0.618107071125493,True
+KE:1194,"Increase, DNA damage",E2F1,Carboplatin 24h,1.01443555284919,True
+KE:1194,"Increase, DNA damage",E2F1,Carboplatin 72h,1.44974770498265,True
+KE:1194,"Increase, DNA damage",E2F1,Cisplatin 24h,0.83776137236338,True
+KE:1194,"Increase, DNA damage",FAS,Oxaliplatin 24h,0.828534663464819,True
+KE:1194,"Increase, DNA damage",FAS,Oxaliplatin 48h,0.87094162913694,True
+KE:1194,"Increase, DNA damage",FAS,Oxaliplatin 72h,0.706857199598522,True
+KE:1194,"Increase, DNA damage",GADD45A,Carboplatin 48h,1.22857013130756,True
+KE:1194,"Increase, DNA damage",GADD45A,Carboplatin 72h,1.5416241215894,True
+KE:1194,"Increase, DNA damage",GADD45A,Cisplatin 24h,0.531908782895009,True
+KE:1194,"Increase, DNA damage",GADD45A,Cisplatin 48h,0.611525160167477,True
+KE:1194,"Increase, DNA damage",GADD45A,Oxaliplatin 24h,0.903683564053037,True
+KE:1194,"Increase, DNA damage",GADD45A,Oxaliplatin 48h,0.76495279000583,True
+KE:1194,"Increase, DNA damage",H2AX,Carboplatin 24h,0.759843875543653,True
+KE:1194,"Increase, DNA damage",H2AX,Carboplatin 48h,1.49012050095606,True
+KE:1194,"Increase, DNA damage",H2AX,Carboplatin 72h,1.35409277237895,True
+KE:1194,"Increase, DNA damage",H2AX,Cisplatin 24h,0.748692804534582,True
+KE:1194,"Increase, DNA damage",MDM2,Carboplatin 48h,1.36899791585692,True
+KE:1194,"Increase, DNA damage",MDM2,Carboplatin 72h,1.53603352553125,True
+KE:1194,"Increase, DNA damage",MDM2,Cisplatin 24h,0.7495501119965,True
+KE:1194,"Increase, DNA damage",MDM2,Cisplatin 48h,1.21449342485783,True
+KE:1194,"Increase, DNA damage",MDM2,Cisplatin 72h,0.714439639693128,True
+KE:1194,"Increase, DNA damage",MDM2,Oxaliplatin 24h,1.42958507160962,True
+KE:1194,"Increase, DNA damage",MDM2,Oxaliplatin 48h,1.60136780111314,True
+KE:1194,"Increase, DNA damage",MDM2,Oxaliplatin 72h,1.59905925875044,True
+KE:1194,"Increase, DNA damage",MYC,Carboplatin 72h,1.42832705878669,True
+KE:1194,"Increase, DNA damage",MYC,Cisplatin 72h,0.61140406933378,True
+KE:1194,"Increase, DNA damage",MYC,Oxaliplatin 48h,0.858674490100299,True
+KE:1194,"Increase, DNA damage",MYC,Oxaliplatin 72h,1.01948541173669,True
+KE:1194,"Increase, DNA damage",PIDD1,Carboplatin 48h,1.35894815951439,True
+KE:1194,"Increase, DNA damage",PIDD1,Carboplatin 72h,1.98654464278382,True
+KE:1194,"Increase, DNA damage",PIDD1,Cisplatin 24h,1.02701157077468,True
+KE:1194,"Increase, DNA damage",PIDD1,Cisplatin 72h,0.605176124890449,True
+KE:1194,"Increase, DNA damage",PIDD1,Oxaliplatin 24h,1.5537796788165,True
+KE:1194,"Increase, DNA damage",PIDD1,Oxaliplatin 48h,1.20165058589314,True
+KE:1194,"Increase, DNA damage",PIDD1,Oxaliplatin 72h,1.2291728566814,True
+KE:1194,"Increase, DNA damage",PMAIP1,Carboplatin 48h,1.27555233032776,True
+KE:1194,"Increase, DNA damage",PMAIP1,Cisplatin 24h,0.566967839956207,True
+KE:1194,"Increase, DNA damage",PMAIP1,Cisplatin 48h,0.71998673837866,True
+KE:1194,"Increase, DNA damage",PMAIP1,Oxaliplatin 24h,0.960717932865153,True
+KE:1194,"Increase, DNA damage",PMAIP1,Oxaliplatin 48h,0.80734189670709,True
+KE:1194,"Increase, DNA damage",RAD1,Carboplatin 24h,0.50759089135973,True
+KE:1194,"Increase, DNA damage",RAD50,Oxaliplatin 72h,0.681947768606062,True
+KE:1194,"Increase, DNA damage",RAD51,Carboplatin 24h,1.17861231188333,True
+KE:1194,"Increase, DNA damage",RAD51,Carboplatin 48h,1.91006330226397,True
+KE:1194,"Increase, DNA damage",RAD51,Carboplatin 72h,1.63130571226642,True
+KE:1194,"Increase, DNA damage",RAD51,Cisplatin 24h,1.23331922927083,True
+KE:1194,"Increase, DNA damage",RAD52,Carboplatin 72h,0.850586140340297,True
+KE:1194,"Increase, DNA damage",RB1,Carboplatin 72h,-0.491362000067379,True
+KE:1194,"Increase, DNA damage",RPA2,Carboplatin 24h,0.477091484714815,True
+KE:1194,"Increase, DNA damage",RPA2,Carboplatin 48h,0.567472592284891,True
+KE:1194,"Increase, DNA damage",RPA2,Cisplatin 24h,0.481403629872847,True
+KE:1194,"Increase, DNA damage",RRM2B,Carboplatin 72h,0.478043313919989,True
+KE:1194,"Increase, DNA damage",RRM2B,Cisplatin 24h,0.345382336445805,True
+KE:1194,"Increase, DNA damage",RRM2B,Cisplatin 48h,0.601745265441061,True
+KE:1194,"Increase, DNA damage",RRM2B,Oxaliplatin 24h,0.610455452638212,True
+KE:1194,"Increase, DNA damage",RRM2B,Oxaliplatin 48h,0.504229826231253,True
+KE:1194,"Increase, DNA damage",RRM2B,Oxaliplatin 72h,0.402891720785422,True
+KE:1194,"Increase, DNA damage",SESN1,Carboplatin 48h,0.619611903737477,True
+KE:1194,"Increase, DNA damage",SESN1,Carboplatin 72h,0.995914032494848,True
+KE:1194,"Increase, DNA damage",SESN1,Oxaliplatin 24h,0.613307592788353,True
+KE:1194,"Increase, DNA damage",SFN,Carboplatin 24h,0.614123571625005,True
+KE:1194,"Increase, DNA damage",SFN,Carboplatin 48h,1.0479242517764,True
+KE:1194,"Increase, DNA damage",SFN,Carboplatin 72h,1.11430837840384,True
+KE:1194,"Increase, DNA damage",SFN,Cisplatin 24h,0.798544004431662,True
+KE:1194,"Increase, DNA damage",SFN,Oxaliplatin 24h,0.71535352330533,True
+KE:1194,"Increase, DNA damage",TLK1,Carboplatin 72h,-0.651957373925292,True
+KE:1194,"Increase, DNA damage",TNFRSF10B,Cisplatin 24h,0.334872063875795,True
+KE:1194,"Increase, DNA damage",TNFRSF10B,Oxaliplatin 24h,0.402032949577048,True
+KE:1194,"Increase, DNA damage",TP53,Carboplatin 72h,0.818678402453486,True
+KE:1392,"Increase, Oxidative Stress ",AKT1,Carboplatin 72h,-0.361241775558503,True
+KE:1392,"Increase, Oxidative Stress ",BCL2,Carboplatin 48h,-1.12719664738889,True
+KE:1392,"Increase, Oxidative Stress ",BCL2,Cisplatin 48h,-1.55538890467527,True
+KE:1392,"Increase, Oxidative Stress ",BCL2,Cisplatin 72h,-1.77358694557335,True
+KE:1392,"Increase, Oxidative Stress ",BCL2,Oxaliplatin 24h,-1.15755651044577,True
+KE:1392,"Increase, Oxidative Stress ",BCL2,Oxaliplatin 48h,-1.31355641222986,True
+KE:1392,"Increase, Oxidative Stress ",BCL2,Oxaliplatin 72h,-1.38854530200495,True
+KE:1392,"Increase, Oxidative Stress ",CAT,Carboplatin 48h,-0.727835681784542,True
+KE:1392,"Increase, Oxidative Stress ",CAT,Oxaliplatin 24h,-0.641889026606312,True
+KE:1392,"Increase, Oxidative Stress ",CAT,Oxaliplatin 48h,-0.741418145111359,True
+KE:1392,"Increase, Oxidative Stress ",CAT,Oxaliplatin 72h,-0.418273058241167,True
+KE:1392,"Increase, Oxidative Stress ",CCNE1,Carboplatin 24h,1.25059876174126,True
+KE:1392,"Increase, Oxidative Stress ",CCNE1,Carboplatin 72h,1.22712038609522,True
+KE:1392,"Increase, Oxidative Stress ",CCNE1,Cisplatin 24h,0.942167115237631,True
+KE:1392,"Increase, Oxidative Stress ",CDK2,Cisplatin 24h,0.533550073969467,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Carboplatin 24h,0.642541090550194,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Carboplatin 48h,1.21284925520875,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Carboplatin 72h,1.35081768042156,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Cisplatin 24h,0.956247767767025,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Cisplatin 48h,1.00818863842914,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Cisplatin 72h,0.758858456380815,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Oxaliplatin 24h,1.16097103565646,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Oxaliplatin 48h,1.17160901898911,True
+KE:1392,"Increase, Oxidative Stress ",CDKN1A,Oxaliplatin 72h,1.09735181800092,True
+KE:1392,"Increase, Oxidative Stress ",CHEK1,Carboplatin 72h,0.693740293987204,True
+KE:1392,"Increase, Oxidative Stress ",CXCL8,Cisplatin 24h,0.703600186851771,True
+KE:1392,"Increase, Oxidative Stress ",CXCL8,Cisplatin 48h,1.91754668855454,True
+KE:1392,"Increase, Oxidative Stress ",FOXO1,Carboplatin 48h,-0.603945380122914,True
+KE:1392,"Increase, Oxidative Stress ",FOXO1,Carboplatin 72h,-1.15021201520359,True
+KE:1392,"Increase, Oxidative Stress ",GCLC,Carboplatin 48h,0.470852352070089,True
+KE:1392,"Increase, Oxidative Stress ",GCLC,Carboplatin 72h,0.66239974417165,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Carboplatin 48h,0.621461141317935,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Carboplatin 72h,0.970435872577525,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Cisplatin 24h,0.504052851425766,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Cisplatin 48h,0.684731560497795,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Cisplatin 72h,0.509633012004163,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Oxaliplatin 24h,0.88592876914997,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Oxaliplatin 48h,1.053654831469,True
+KE:1392,"Increase, Oxidative Stress ",GPX1,Oxaliplatin 72h,0.958922608468327,True
+KE:1392,"Increase, Oxidative Stress ",GPX3,Cisplatin 72h,-0.533626866991948,True
+KE:1392,"Increase, Oxidative Stress ",GPX3,Oxaliplatin 48h,-0.760021042577109,True
+KE:1392,"Increase, Oxidative Stress ",GPX3,Oxaliplatin 72h,-1.31059796914637,True
+KE:1392,"Increase, Oxidative Stress ",GSR,Carboplatin 48h,0.354923266827774,True
+KE:1392,"Increase, Oxidative Stress ",HMOX1,Carboplatin 24h,1.0190219620948,True
+KE:1392,"Increase, Oxidative Stress ",HMOX1,Carboplatin 48h,1.92330971683739,True
+KE:1392,"Increase, Oxidative Stress ",HMOX1,Carboplatin 72h,1.84486298682421,True
+KE:1392,"Increase, Oxidative Stress ",HMOX1,Cisplatin 24h,0.714504871636341,True
+KE:1392,"Increase, Oxidative Stress ",HMOX1,Cisplatin 48h,0.936989414658889,True
+KE:1392,"Increase, Oxidative Stress ",ICAM1,Carboplatin 72h,-1.17200337628697,True
+KE:1392,"Increase, Oxidative Stress ",IL1A,Carboplatin 48h,1.42908076373931,True
+KE:1392,"Increase, Oxidative Stress ",IL1A,Cisplatin 24h,1.07307334241374,True
+KE:1392,"Increase, Oxidative Stress ",IL1A,Cisplatin 48h,1.73310840673951,True
+KE:1392,"Increase, Oxidative Stress ",IL1A,Oxaliplatin 24h,1.41899144966628,True
+KE:1392,"Increase, Oxidative Stress ",IL1A,Oxaliplatin 48h,1.62265646828333,True
+KE:1392,"Increase, Oxidative Stress ",JUNB,Carboplatin 72h,-0.907403373361192,True
+KE:1392,"Increase, Oxidative Stress ",JUNB,Oxaliplatin 48h,-0.553516944588073,True
+KE:1392,"Increase, Oxidative Stress ",JUNB,Oxaliplatin 72h,-1.09402790280852,True
+KE:1392,"Increase, Oxidative Stress ",KEAP1,Carboplatin 72h,0.682938567888137,True
+KE:1392,"Increase, Oxidative Stress ",KEAP1,Cisplatin 24h,0.406071608249452,True
+KE:1392,"Increase, Oxidative Stress ",MAOA,Oxaliplatin 48h,-0.700869471882183,True
+KE:1392,"Increase, Oxidative Stress ",MAOA,Oxaliplatin 72h,-0.940575660023288,True
+KE:1392,"Increase, Oxidative Stress ",MAP2K3,Carboplatin 48h,0.587308267161753,True
+KE:1392,"Increase, Oxidative Stress ",MAP2K3,Cisplatin 24h,0.394474310519128,True
+KE:1392,"Increase, Oxidative Stress ",MAP2K3,Cisplatin 48h,0.774064173555324,True
+KE:1392,"Increase, Oxidative Stress ",MAP2K3,Oxaliplatin 24h,0.507427265840116,True
+KE:1392,"Increase, Oxidative Stress ",MAP2K3,Oxaliplatin 48h,0.618688306728984,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Carboplatin 48h,-1.29296257183898,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Carboplatin 72h,-2.62456077030608,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Cisplatin 24h,-0.58881647900068,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Cisplatin 48h,-0.499543709791569,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Cisplatin 72h,-0.56937062383914,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Oxaliplatin 24h,-0.924395147543596,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Oxaliplatin 48h,-0.634950530760495,True
+KE:1392,"Increase, Oxidative Stress ",MAP3K5,Oxaliplatin 72h,-0.827702562546879,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Carboplatin 48h,1.36899791585692,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Carboplatin 72h,1.53603352553125,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Cisplatin 24h,0.7495501119965,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Cisplatin 48h,1.21449342485783,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Cisplatin 72h,0.714439639693128,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Oxaliplatin 24h,1.42958507160962,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Oxaliplatin 48h,1.60136780111314,True
+KE:1392,"Increase, Oxidative Stress ",MDM2,Oxaliplatin 72h,1.59905925875044,True
+KE:1392,"Increase, Oxidative Stress ",MGST1,Carboplatin 48h,0.810787454149461,True
+KE:1392,"Increase, Oxidative Stress ",MT1X,Carboplatin 72h,-1.36110276614463,True
+KE:1392,"Increase, Oxidative Stress ",MT1X,Oxaliplatin 48h,-0.643421140656313,True
+KE:1392,"Increase, Oxidative Stress ",MT1X,Oxaliplatin 72h,-1.5031280043259,True
+KE:1392,"Increase, Oxidative Stress ",NFIX,Carboplatin 48h,-1.01022794718978,True
+KE:1392,"Increase, Oxidative Stress ",NFIX,Carboplatin 72h,-1.11272465325667,True
+KE:1392,"Increase, Oxidative Stress ",NFIX,Cisplatin 48h,-0.434707036733823,True
+KE:1392,"Increase, Oxidative Stress ",NFIX,Oxaliplatin 24h,-0.657615759388133,True
+KE:1392,"Increase, Oxidative Stress ",NFIX,Oxaliplatin 48h,-0.447268965269086,True
+KE:1392,"Increase, Oxidative Stress ",NOX4,Carboplatin 48h,-1.59460274202639,True
+KE:1392,"Increase, Oxidative Stress ",NOX4,Carboplatin 72h,-3.0941007560467,True
+KE:1392,"Increase, Oxidative Stress ",NOX4,Oxaliplatin 24h,-0.999620141771994,True
+KE:1392,"Increase, Oxidative Stress ",NOX4,Oxaliplatin 48h,-1.02626042500222,True
+KE:1392,"Increase, Oxidative Stress ",NQO1,Carboplatin 48h,1.13413471939554,True
+KE:1392,"Increase, Oxidative Stress ",NQO1,Carboplatin 72h,0.800316723461398,True
+KE:1392,"Increase, Oxidative Stress ",PTGS2,Carboplatin 48h,1.02075733067634,True
+KE:1392,"Increase, Oxidative Stress ",PTGS2,Cisplatin 24h,1.11296421142864,True
+KE:1392,"Increase, Oxidative Stress ",PTGS2,Cisplatin 48h,1.60044795287035,True
+KE:1392,"Increase, Oxidative Stress ",PTGS2,Oxaliplatin 24h,0.695619681478518,True
+KE:1392,"Increase, Oxidative Stress ",RPS6KA5,Carboplatin 72h,-0.838272848206651,True
+KE:1392,"Increase, Oxidative Stress ",RPS6KA5,Oxaliplatin 72h,-0.871768921330812,True
+KE:1392,"Increase, Oxidative Stress ",SOD1,Carboplatin 48h,0.420725465457271,True
+KE:1392,"Increase, Oxidative Stress ",TNF,Cisplatin 48h,0.912814881441597,True
+KE:1392,"Increase, Oxidative Stress ",TP53,Carboplatin 72h,0.818678402453486,True
+KE:1392,"Increase, Oxidative Stress ",TXNRD1,Carboplatin 24h,0.631264197606043,True
+KE:1392,"Increase, Oxidative Stress ",TXNRD1,Carboplatin 48h,1.03298490287509,True
+KE:1392,"Increase, Oxidative Stress ",TXNRD1,Cisplatin 24h,0.554031216384825,True
+KE:1392,"Increase, Oxidative Stress ",TXNRD1,Cisplatin 48h,0.634684087588333,True
+KE:1392,"Increase, Oxidative Stress ",TXNRD1,Oxaliplatin 24h,0.564980888281391,True
+KE:1392,"Increase, Oxidative Stress ",TXNRD1,Oxaliplatin 48h,0.546397118763141,True
+KE:1392,"Increase, Oxidative Stress ",UGT1A6,Carboplatin 72h,-3.20788753624311,True
+KE:1392,"Increase, Oxidative Stress ",UGT1A6,Cisplatin 48h,-2.46911147862012,True
+KE:1392,"Increase, Oxidative Stress ",UGT1A6,Oxaliplatin 48h,-3.55556421701083,True
+KE:1392,"Increase, Oxidative Stress ",UGT1A6,Oxaliplatin 72h,-4.13101223808637,True
+KE:1392,"Increase, Oxidative Stress ",XDH,Oxaliplatin 24h,0.675398447496131,True
+KE:1825,"Increase, Cell death",AIFM2,Carboplatin 24h,0.720077851110949,True
+KE:1825,"Increase, Cell death",AIFM2,Carboplatin 72h,0.902643635373139,True
+KE:1825,"Increase, Cell death",AIFM2,Cisplatin 24h,0.797714600501942,True
+KE:1825,"Increase, Cell death",AIFM2,Oxaliplatin 24h,0.812776500561942,True
+KE:1825,"Increase, Cell death",AKT1,Carboplatin 72h,-0.361241775558503,True
+KE:1825,"Increase, Cell death",ATG101,Cisplatin 48h,0.381468846464893,True
+KE:1825,"Increase, Cell death",ATG101,Oxaliplatin 48h,0.45243233826447,True
+KE:1825,"Increase, Cell death",ATG3,Oxaliplatin 48h,0.483658776647092,True
+KE:1825,"Increase, Cell death",ATG3,Oxaliplatin 72h,0.552655222234721,True
+KE:1825,"Increase, Cell death",ATG7,Carboplatin 24h,-0.512708301485474,True
+KE:1825,"Increase, Cell death",ATG7,Carboplatin 48h,-1.03102543239394,True
+KE:1825,"Increase, Cell death",ATG7,Carboplatin 72h,-1.53382647817242,True
+KE:1825,"Increase, Cell death",BAG3,Carboplatin 48h,0.606853620064825,True
+KE:1825,"Increase, Cell death",BAG3,Carboplatin 72h,0.77527305415821,True
+KE:1825,"Increase, Cell death",BAK1,Carboplatin 48h,0.877768917155877,True
+KE:1825,"Increase, Cell death",BAK1,Carboplatin 72h,1.19668300731837,True
+KE:1825,"Increase, Cell death",BAK1,Cisplatin 24h,0.5940546469275,True
+KE:1825,"Increase, Cell death",BAK1,Cisplatin 48h,0.584035830214487,True
+KE:1825,"Increase, Cell death",BAK1,Oxaliplatin 24h,0.824156326066712,True
+KE:1825,"Increase, Cell death",BAK1,Oxaliplatin 48h,0.739383144720676,True
+KE:1825,"Increase, Cell death",BAK1,Oxaliplatin 72h,0.714285486304667,True
+KE:1825,"Increase, Cell death",BAX,Cisplatin 24h,0.44890354491718,True
+KE:1825,"Increase, Cell death",BAX,Cisplatin 48h,0.514645000876841,True
+KE:1825,"Increase, Cell death",BAX,Cisplatin 72h,0.487654576837505,True
+KE:1825,"Increase, Cell death",BAX,Oxaliplatin 24h,0.385864908243112,True
+KE:1825,"Increase, Cell death",BAX,Oxaliplatin 48h,0.50483924087489,True
+KE:1825,"Increase, Cell death",BAX,Oxaliplatin 72h,0.562827588755141,True
+KE:1825,"Increase, Cell death",BBC3,Carboplatin 48h,0.828072038100934,True
+KE:1825,"Increase, Cell death",BBC3,Carboplatin 72h,0.775833824201561,True
+KE:1825,"Increase, Cell death",BBC3,Cisplatin 24h,0.731810211689202,True
+KE:1825,"Increase, Cell death",BBC3,Cisplatin 48h,0.627627489658127,True
+KE:1825,"Increase, Cell death",BBC3,Oxaliplatin 24h,0.646790308967704,True
+KE:1825,"Increase, Cell death",BCL2,Carboplatin 48h,-1.12719664738889,True
+KE:1825,"Increase, Cell death",BCL2,Cisplatin 48h,-1.55538890467527,True
+KE:1825,"Increase, Cell death",BCL2,Cisplatin 72h,-1.77358694557335,True
+KE:1825,"Increase, Cell death",BCL2,Oxaliplatin 24h,-1.15755651044577,True
+KE:1825,"Increase, Cell death",BCL2,Oxaliplatin 48h,-1.31355641222986,True
+KE:1825,"Increase, Cell death",BCL2,Oxaliplatin 72h,-1.38854530200495,True
+KE:1825,"Increase, Cell death",BCL2L11,Cisplatin 48h,-1.02226920729809,True
+KE:1825,"Increase, Cell death",BCL2L11,Oxaliplatin 48h,-1.29733392501683,True
+KE:1825,"Increase, Cell death",BCL2L11,Oxaliplatin 72h,-0.889062435595152,True
+KE:1825,"Increase, Cell death",BIRC3,Cisplatin 24h,0.564585623484024,True
+KE:1825,"Increase, Cell death",BIRC3,Cisplatin 48h,0.631563002283094,True
+KE:1825,"Increase, Cell death",BIRC3,Oxaliplatin 24h,0.655115453863081,True
+KE:1825,"Increase, Cell death",BIRC5,Carboplatin 48h,2.60817777440658,True
+KE:1825,"Increase, Cell death",BIRC5,Carboplatin 72h,3.17739572402706,True
+KE:1825,"Increase, Cell death",BMF,Carboplatin 72h,-1.54129487216196,True
+KE:1825,"Increase, Cell death",BMF,Cisplatin 72h,-0.701980711115869,True
+KE:1825,"Increase, Cell death",BMF,Oxaliplatin 72h,-1.83556566980473,True
+KE:1825,"Increase, Cell death",CASP2,Carboplatin 72h,0.730719548292462,True
+KE:1825,"Increase, Cell death",CASP4,Oxaliplatin 48h,-0.469294120464262,True
+KE:1825,"Increase, Cell death",CASP7,Carboplatin 72h,0.603901597458666,True
+KE:1825,"Increase, Cell death",CASP8,Carboplatin 48h,0.498383561837065,True
+KE:1825,"Increase, Cell death",CASP8,Carboplatin 72h,0.602905229519145,True
+KE:1825,"Increase, Cell death",CDKN2A,Carboplatin 48h,0.347849854560377,True
+KE:1825,"Increase, Cell death",CDKN2A,Cisplatin 24h,0.345799868352577,True
+KE:1825,"Increase, Cell death",CRADD,Carboplatin 24h,-1.21403984238441,True
+KE:1825,"Increase, Cell death",CRADD,Carboplatin 48h,-1.85076734411002,True
+KE:1825,"Increase, Cell death",CRADD,Carboplatin 72h,-2.16304450126986,True
+KE:1825,"Increase, Cell death",CYCS,Carboplatin 72h,0.849667014445464,True
+KE:1825,"Increase, Cell death",CYCS,Oxaliplatin 48h,0.494371149301023,True
+KE:1825,"Increase, Cell death",CYCS,Oxaliplatin 72h,0.431159783282955,True
+KE:1825,"Increase, Cell death",DFFA,Oxaliplatin 48h,0.44267632556821,True
+KE:1825,"Increase, Cell death",DFFA,Oxaliplatin 72h,0.54212685368204,True
+KE:1825,"Increase, Cell death",FAS,Oxaliplatin 24h,0.828534663464819,True
+KE:1825,"Increase, Cell death",FAS,Oxaliplatin 48h,0.87094162913694,True
+KE:1825,"Increase, Cell death",FAS,Oxaliplatin 72h,0.706857199598522,True
+KE:1825,"Increase, Cell death",FTL,Carboplatin 72h,0.705365877735609,True
+KE:1825,"Increase, Cell death",HELLS,Carboplatin 72h,1.36608014026726,True
+KE:1825,"Increase, Cell death",HSPA1A,Oxaliplatin 48h,-0.568922074029043,True
+KE:1825,"Increase, Cell death",HSPA1A,Oxaliplatin 72h,-0.799633983292444,True
+KE:1825,"Increase, Cell death",IGF1R,Carboplatin 48h,-0.679561310326267,True
+KE:1825,"Increase, Cell death",IGF1R,Carboplatin 72h,-0.973773794209061,True
+KE:1825,"Increase, Cell death",IGF2,Carboplatin 72h,-2.79275598295758,True
+KE:1825,"Increase, Cell death",IGF2,Cisplatin 72h,-1.37653268357352,True
+KE:1825,"Increase, Cell death",IGF2,Oxaliplatin 72h,-1.98773519809125,True
+KE:1825,"Increase, Cell death",IRAK1,Carboplatin 72h,0.798817818469588,True
+KE:1825,"Increase, Cell death",IRAK1,Oxaliplatin 48h,1.10658947412253,True
+KE:1825,"Increase, Cell death",IRAK1,Oxaliplatin 72h,1.13507072273272,True
+KE:1825,"Increase, Cell death",IRF5,Carboplatin 72h,1.37693803695914,True
+KE:1825,"Increase, Cell death",IRF6,Carboplatin 48h,0.573305568822311,True
+KE:1825,"Increase, Cell death",IRF6,Oxaliplatin 24h,0.528569674074342,True
+KE:1825,"Increase, Cell death",IRF7,Carboplatin 72h,0.514782975109088,True
+KE:1825,"Increase, Cell death",JUN,Oxaliplatin 24h,0.558585127788886,True
+KE:1825,"Increase, Cell death",MAP3K14,Oxaliplatin 72h,0.849015470326158,True
+KE:1825,"Increase, Cell death",MAP3K5,Carboplatin 48h,-1.29296257183898,True
+KE:1825,"Increase, Cell death",MAP3K5,Carboplatin 72h,-2.62456077030608,True
+KE:1825,"Increase, Cell death",MAP3K5,Cisplatin 24h,-0.58881647900068,True
+KE:1825,"Increase, Cell death",MAP3K5,Cisplatin 48h,-0.499543709791569,True
+KE:1825,"Increase, Cell death",MAP3K5,Cisplatin 72h,-0.56937062383914,True
+KE:1825,"Increase, Cell death",MAP3K5,Oxaliplatin 24h,-0.924395147543596,True
+KE:1825,"Increase, Cell death",MAP3K5,Oxaliplatin 48h,-0.634950530760495,True
+KE:1825,"Increase, Cell death",MAP3K5,Oxaliplatin 72h,-0.827702562546879,True
+KE:1825,"Increase, Cell death",MDM2,Carboplatin 48h,1.36899791585692,True
+KE:1825,"Increase, Cell death",MDM2,Carboplatin 72h,1.53603352553125,True
+KE:1825,"Increase, Cell death",MDM2,Cisplatin 24h,0.7495501119965,True
+KE:1825,"Increase, Cell death",MDM2,Cisplatin 48h,1.21449342485783,True
+KE:1825,"Increase, Cell death",MDM2,Cisplatin 72h,0.714439639693128,True
+KE:1825,"Increase, Cell death",MDM2,Oxaliplatin 24h,1.42958507160962,True
+KE:1825,"Increase, Cell death",MDM2,Oxaliplatin 48h,1.60136780111314,True
+KE:1825,"Increase, Cell death",MDM2,Oxaliplatin 72h,1.59905925875044,True
+KE:1825,"Increase, Cell death",MYC,Carboplatin 72h,1.42832705878669,True
+KE:1825,"Increase, Cell death",MYC,Cisplatin 72h,0.61140406933378,True
+KE:1825,"Increase, Cell death",MYC,Oxaliplatin 48h,0.858674490100299,True
+KE:1825,"Increase, Cell death",MYC,Oxaliplatin 72h,1.01948541173669,True
+KE:1825,"Increase, Cell death",MYD88,Carboplatin 72h,0.565547063215522,True
+KE:1825,"Increase, Cell death",NFKBIB,Carboplatin 24h,0.453879748165571,True
+KE:1825,"Increase, Cell death",NFKBIB,Carboplatin 48h,1.12220123555194,True
+KE:1825,"Increase, Cell death",NFKBIB,Carboplatin 72h,0.973459542568529,True
+KE:1825,"Increase, Cell death",NFKBIB,Cisplatin 24h,0.530731627023031,True
+KE:1825,"Increase, Cell death",NFKBIB,Cisplatin 48h,0.719731865854784,True
+KE:1825,"Increase, Cell death",NFKBIB,Oxaliplatin 24h,0.551657481906759,True
+KE:1825,"Increase, Cell death",NFKBIB,Oxaliplatin 48h,0.689493769590169,True
+KE:1825,"Increase, Cell death",PARP1,Carboplatin 72h,-0.424948528833079,True
+KE:1825,"Increase, Cell death",PIDD1,Carboplatin 48h,1.35894815951439,True
+KE:1825,"Increase, Cell death",PIDD1,Carboplatin 72h,1.98654464278382,True
+KE:1825,"Increase, Cell death",PIDD1,Cisplatin 24h,1.02701157077468,True
+KE:1825,"Increase, Cell death",PIDD1,Cisplatin 72h,0.605176124890449,True
+KE:1825,"Increase, Cell death",PIDD1,Oxaliplatin 24h,1.5537796788165,True
+KE:1825,"Increase, Cell death",PIDD1,Oxaliplatin 48h,1.20165058589314,True
+KE:1825,"Increase, Cell death",PIDD1,Oxaliplatin 72h,1.2291728566814,True
+KE:1825,"Increase, Cell death",PIK3C3,Carboplatin 72h,-0.620810048785844,True
+KE:1825,"Increase, Cell death",PIK3C3,Cisplatin 24h,-0.347517131017485,True
+KE:1825,"Increase, Cell death",PIK3R1,Carboplatin 72h,-0.861918896840849,True
+KE:1825,"Increase, Cell death",PIK3R1,Cisplatin 24h,-0.791128545049536,True
+KE:1825,"Increase, Cell death",PIK3R4,Oxaliplatin 72h,-0.40432063435084,True
+KE:1825,"Increase, Cell death",PLA2G4A,Carboplatin 72h,-1.95089460438788,True
+KE:1825,"Increase, Cell death",PLA2G4A,Oxaliplatin 24h,-0.909698086619177,True
+KE:1825,"Increase, Cell death",PMAIP1,Carboplatin 48h,1.27555233032776,True
+KE:1825,"Increase, Cell death",PMAIP1,Cisplatin 24h,0.566967839956207,True
+KE:1825,"Increase, Cell death",PMAIP1,Cisplatin 48h,0.71998673837866,True
+KE:1825,"Increase, Cell death",PMAIP1,Oxaliplatin 24h,0.960717932865153,True
+KE:1825,"Increase, Cell death",PMAIP1,Oxaliplatin 48h,0.80734189670709,True
+KE:1825,"Increase, Cell death",PRKAB2,Carboplatin 72h,0.848157583672322,True
+KE:1825,"Increase, Cell death",PRKAG2,Cisplatin 48h,0.437421219619275,True
+KE:1825,"Increase, Cell death",PRKAG2,Cisplatin 72h,0.767199785520429,True
+KE:1825,"Increase, Cell death",PRKAG2,Oxaliplatin 72h,0.570351398989136,True
+KE:1825,"Increase, Cell death",PRKD1,Carboplatin 48h,-1.64355401527741,True
+KE:1825,"Increase, Cell death",PRKD1,Carboplatin 72h,-2.95143728056936,True
+KE:1825,"Increase, Cell death",PRKD1,Cisplatin 24h,-0.652151155127376,True
+KE:1825,"Increase, Cell death",PRKD1,Cisplatin 48h,-0.532500907859208,True
+KE:1825,"Increase, Cell death",PRKD1,Cisplatin 72h,-0.531375414427387,True
+KE:1825,"Increase, Cell death",PRKD1,Oxaliplatin 24h,-0.918394361763081,True
+KE:1825,"Increase, Cell death",PTPN13,Carboplatin 48h,-1.16570056454084,True
+KE:1825,"Increase, Cell death",PTPN13,Carboplatin 72h,-0.939032346676658,True
+KE:1825,"Increase, Cell death",PTPN13,Cisplatin 24h,-0.836032003184085,True
+KE:1825,"Increase, Cell death",PTPN13,Cisplatin 48h,-0.869567509408738,True
+KE:1825,"Increase, Cell death",PTPN13,Oxaliplatin 24h,-1.1019509076583,True
+KE:1825,"Increase, Cell death",PTPN13,Oxaliplatin 48h,-1.1894174337539,True
+KE:1825,"Increase, Cell death",PTPN13,Oxaliplatin 72h,-0.967108987613127,True
+KE:1825,"Increase, Cell death",PTRH2,Carboplatin 72h,0.768666971476868,True
+KE:1825,"Increase, Cell death",RELA,Carboplatin 48h,0.33167633115228,True
+KE:1825,"Increase, Cell death",RELA,Carboplatin 72h,0.429828701654296,True
+KE:1825,"Increase, Cell death",RPTOR,Carboplatin 24h,-1.13276209070673,True
+KE:1825,"Increase, Cell death",RPTOR,Carboplatin 48h,-2.32262861700106,True
+KE:1825,"Increase, Cell death",RPTOR,Carboplatin 72h,-3.12638149676725,True
+KE:1825,"Increase, Cell death",RPTOR,Cisplatin 24h,-1.06512745113525,True
+KE:1825,"Increase, Cell death",RPTOR,Oxaliplatin 24h,-0.820552264561661,True
+KE:1825,"Increase, Cell death",SEPTIN4,Oxaliplatin 48h,-0.926783353975491,True
+KE:1825,"Increase, Cell death",SEPTIN4,Oxaliplatin 72h,-0.872513854345225,True
+KE:1825,"Increase, Cell death",TNF,Cisplatin 48h,0.912814881441597,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Carboplatin 24h,0.495738365039308,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Carboplatin 48h,1.03171123059163,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Carboplatin 72h,0.944859073770033,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Cisplatin 24h,0.679255671065579,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Cisplatin 48h,0.664143671581463,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Oxaliplatin 24h,1.12540596322138,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Oxaliplatin 48h,1.10359579182118,True
+KE:1825,"Increase, Cell death",TNFRSF10A,Oxaliplatin 72h,0.8681738484225,True
+KE:1825,"Increase, Cell death",TNFRSF10B,Cisplatin 24h,0.334872063875795,True
+KE:1825,"Increase, Cell death",TNFRSF10B,Oxaliplatin 24h,0.402032949577048,True
+KE:1825,"Increase, Cell death",TNFRSF10C,Carboplatin 48h,0.7086066988861,True
+KE:1825,"Increase, Cell death",TNFRSF10C,Carboplatin 72h,0.83536717477763,True
+KE:1825,"Increase, Cell death",TNFRSF10C,Cisplatin 24h,1.01428964558906,True
+KE:1825,"Increase, Cell death",TNFRSF10C,Cisplatin 48h,0.770529601498139,True
+KE:1825,"Increase, Cell death",TNFRSF10C,Oxaliplatin 24h,1.05551900413196,True
+KE:1825,"Increase, Cell death",TNFRSF10C,Oxaliplatin 48h,0.625731286428884,True
+KE:1825,"Increase, Cell death",TNFRSF21,Cisplatin 72h,0.381345208105489,True
+KE:1825,"Increase, Cell death",TNFRSF6B,Carboplatin 48h,-2.00445207655876,True
+KE:1825,"Increase, Cell death",TNFRSF6B,Carboplatin 72h,-2.99016705140368,True
+KE:1825,"Increase, Cell death",TNFRSF6B,Cisplatin 48h,-0.945460809350377,True
+KE:1825,"Increase, Cell death",TNFRSF6B,Cisplatin 72h,-1.09105807328645,True
+KE:1825,"Increase, Cell death",TNFRSF6B,Oxaliplatin 72h,-1.06222739314349,True
+KE:1825,"Increase, Cell death",TNFSF10,Carboplatin 72h,-1.8723544225292,True
+KE:1825,"Increase, Cell death",TP53,Carboplatin 72h,0.818678402453486,True
+KE:1825,"Increase, Cell death",TP73,Carboplatin 72h,-1.08640387451749,True
+KE:1825,"Increase, Cell death",TRAF1,Carboplatin 48h,1.21110977296429,True
+KE:1825,"Increase, Cell death",TRAF1,Cisplatin 24h,0.92448016970814,True
+KE:1825,"Increase, Cell death",TRAF1,Cisplatin 48h,1.09640153290479,True
+KE:1825,"Increase, Cell death",TRAF1,Oxaliplatin 24h,1.03021884466844,True
+KE:1825,"Increase, Cell death",TRAF1,Oxaliplatin 48h,0.970700611940628,True
+KE:1825,"Increase, Cell death",TRAF2,Carboplatin 48h,0.622279191046494,True
+KE:1825,"Increase, Cell death",TRAF3,Carboplatin 72h,-1.18083102995522,True
+KE:1825,"Increase, Cell death",ULK1,Oxaliplatin 48h,-0.60558732614023,True
+KE:1825,"Increase, Cell death",ULK1,Oxaliplatin 72h,-0.687570672958573,True
+KE:1825,"Increase, Cell death",UVRAG,Carboplatin 48h,-0.988298258810847,True
+KE:1825,"Increase, Cell death",UVRAG,Carboplatin 72h,-1.75918033093256,True

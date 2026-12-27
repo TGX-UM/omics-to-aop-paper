@@ -1,0 +1,3 @@
+retrieved: 2026-07-23T11:07:07+02:00
+image: molaop-analyser ghcr.io/marvinm2/molaop-analyser:sha-6193f2d
+image: molaop-builder ghcr.io/marvinm2/molaop-builder:main-2297b5d

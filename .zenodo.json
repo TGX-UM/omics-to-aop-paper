@@ -1,0 +1,27 @@
+{
+  "title": "omics-to-aop-paper: analysis code and results for the AOP 472 transcriptomics case study",
+  "upload_type": "dataset",
+  "description": "Analysis code, frozen molAOP Builder inputs (2026-07-23) and derived results for the AOP 472 case study mapping per-condition differential expression from ciPTEC cells exposed to cisplatin, carboplatin or oxaliplatin onto Key Events with the molAOP Builder and Analyser. Includes Analyser result tables, manuscript tables, the scripts that draw the figures, and an independent re-computation of the over-representation results. Input differential-expression tables are not included; raw data are in BioStudies S-ONTX72, S-ONTX73 and S-ONTX74.",
+  "creators": [
+    {"name": "Lodhi, Saad", "affiliation": "Maastricht University"},
+    {"name": "Boereboom, Floor", "affiliation": "Maastricht University"},
+    {"name": "Barnes, Devon A.", "affiliation": "Utrecht University"},
+    {"name": "Caiment, Florian", "affiliation": "Maastricht University"},
+    {"name": "de Kok, Theo", "affiliation": "Maastricht University"},
+    {"name": "Jennen, Danyel", "affiliation": "Maastricht University"},
+    {"name": "Martens, Marvin", "affiliation": "Maastricht University", "orcid": "0000-0003-2230-0840"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["adverse outcome pathway", "AOP 472", "transcriptomics", "over-representation analysis", "nephrotoxicity", "molAOP"],
+  "related_identifiers": [
+    {"identifier": "10.1016/j.tox.2026.154477", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "10.1016/j.tox.2025.154162", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.21914244", "relation": "requires", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.21914317", "relation": "requires", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.20184643", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "https://www.ebi.ac.uk/biostudies/studies/S-ONTX72", "relation": "isDerivedFrom", "scheme": "url"},
+    {"identifier": "https://www.ebi.ac.uk/biostudies/studies/S-ONTX73", "relation": "isDerivedFrom", "scheme": "url"},
+    {"identifier": "https://www.ebi.ac.uk/biostudies/studies/S-ONTX74", "relation": "isDerivedFrom", "scheme": "url"}
+  ],
+  "grants": [{"id": "10.13039/501100000780::963845"}]
+}

@@ -1,0 +1,5 @@
+Run,Method,Gene-set resources,Mapping confidence,Key Events tested,Harmonised background,Runtime (s),Batch UUID
+B1,ORA (Fisher),"WikiPathways, GO_BP, Reactome",medium + high,7,12545,36.0,13db0449-80f8-42ef-be20-d010f7c7bf89
+B2,ORA (Fisher),WikiPathways,medium + high,7,12545,36.2,6c5f8cea-f681-47a0-9c59-0833be656ced
+B3,ORA (Fisher),GO_BP,medium + high,7,12545,36.0,05cfde01-90f9-4681-bc4e-20aaf60ca1c7
+B4,ORA (Fisher),Reactome,medium + high,7,12545,36.0,aabf849a-2486-4372-8bfd-a3b013a4b6a8

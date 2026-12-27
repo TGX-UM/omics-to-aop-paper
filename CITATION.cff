@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "omics-to-aop-paper: analysis code and results for the AOP 472 transcriptomics case study"
+type: dataset
+authors:
+  - family-names: Lodhi
+    given-names: Saad
+  - family-names: Boereboom
+    given-names: Floor
+  - family-names: Barnes
+    given-names: Devon A.
+  - family-names: Caiment
+    given-names: Florian
+  - family-names: de Kok
+    given-names: Theo
+  - family-names: Jennen
+    given-names: Danyel
+  - family-names: Martens
+    given-names: Marvin
+    orcid: "https://orcid.org/0000-0003-2230-0840"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/TGX-UM/omics-to-aop-paper"
+keywords:
+  - adverse outcome pathway
+  - AOP 472
+  - transcriptomics
+  - over-representation analysis
+  - nephrotoxicity
+  - molAOP
+references:
+  - type: article
+    title: "Comparative transcriptomics reveals shared stress and repair-associated pathway modules in proximal tubule cells exposed to platinum chemotherapeutics"
+    authors:
+      - family-names: Barnes
+        given-names: Devon A.
+    doi: 10.1016/j.tox.2026.154477
+  - type: software
+    title: "molAOP Builder"
+    authors:
+      - family-names: Martens
+        given-names: Marvin
+    doi: 10.5281/zenodo.21914244
+  - type: software
+    title: "molAOP Analyser"
+    authors:
+      - family-names: Martens
+        given-names: Marvin
+    doi: 10.5281/zenodo.21914317

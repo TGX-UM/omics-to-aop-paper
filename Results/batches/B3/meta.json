@@ -1,0 +1,78 @@
+{
+ "tag": "B3",
+ "batch_uuid": "05cfde01-90f9-4681-bc4e-20aaf60ca1c7",
+ "batch_name": "B3 GO_BP med+high ORA",
+ "resources": [
+  "GO_BP"
+ ],
+ "min_confidence": "medium",
+ "method": "ora",
+ "status": "complete",
+ "elapsed_s": 36.0,
+ "upload_row_counts": {
+  "DS1_Carboplatin_24_FULL_DESeq2_results_FDR0.01_20260718_162308.txt": 13814,
+  "DS2_Carboplatin_48_FULL_DESeq2_results_FDR0.01_20260718_162308.txt": 14123,
+  "DS3_Carboplatin_72_FULL_DESeq2_results_FDR0.01_20260718_162308.txt": 14290,
+  "DS1_Cisplatin_24_FULL_DESeq2_results_FDR0.01_20260718_165529.txt": 13888,
+  "DS2_Cisplatin_48_FULL_DESeq2_results_FDR0.01_20260718_165529.txt": 13904,
+  "DS3_Cisplatin_72_FULL_DESeq2_results_FDR0.01_20260718_165529.txt": 13845,
+  "DS1_Oxaliplatin_24_FULL_DESeq2_results_FDR0.01_20260718_155922.txt": 13915,
+  "DS1_Oxaliplatin_48_FULL_DESeq2_results_FDR0.01_20260718_155243.txt": 13984,
+  "DS1_Oxaliplatin_72_FULL_DESeq2_results_FDR0.01_20260718_154117.txt": 13941
+ },
+ "aop": "AOP:472",
+ "logfc_threshold": 0.0,
+ "pval_threshold": 0.01,
+ "id_col": "GeneSymbol",
+ "fc_col": "log2FoldChange",
+ "pval_col": "padj",
+ "analyser_image": "ghcr.io/marvinm2/molaop-analyser:sha-6193f2d",
+ "builder_image": "ghcr.io/marvinm2/molaop-builder:main-2297b5d",
+ "per_condition": [
+  {
+   "position": 0,
+   "status": 200,
+   "html_len": 2011234
+  },
+  {
+   "position": 1,
+   "status": 200,
+   "html_len": 2019283
+  },
+  {
+   "position": 2,
+   "status": 200,
+   "html_len": 2028396
+  },
+  {
+   "position": 3,
+   "status": 200,
+   "html_len": 2017069
+  },
+  {
+   "position": 4,
+   "status": 200,
+   "html_len": 2014053
+  },
+  {
+   "position": 5,
+   "status": 200,
+   "html_len": 2010492
+  },
+  {
+   "position": 6,
+   "status": 200,
+   "html_len": 2018104
+  },
+  {
+   "position": 7,
+   "status": 200,
+   "html_len": 2018438
+  },
+  {
+   "position": 8,
+   "status": 200,
+   "html_len": 2019481
+  }
+ ]
+}

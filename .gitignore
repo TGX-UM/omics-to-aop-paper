@@ -1,0 +1,10 @@
+Data/
+__pycache__/
+*.pyc
+.venv/
+# regenerated locally
+Results/**/*.html
+Results/figures/*.png
+Results/figures/*.pdf
+Results/figures/*.svg
+_upload_reuse_log.json
