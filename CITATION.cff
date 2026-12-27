@@ -26,6 +26,7 @@ authors:
 license:
   - MIT
   - CC-BY-4.0
+doi: 10.5281/zenodo.25690880
 repository-code: "https://github.com/TGX-UM/omics-to-aop-paper"
 keywords:
   - adverse outcome pathway

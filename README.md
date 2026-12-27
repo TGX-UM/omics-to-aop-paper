@@ -1,5 +1,7 @@
 # omics-to-aop-paper
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25690880.svg)](https://doi.org/10.5281/zenodo.25690880)
+
 Analysis code, frozen inputs from the molAOP Builder, and derived results for the AOP 472 case study in:
 
 > Lodhi S, Boereboom F, Barnes DA, Caiment F, de Kok T, Jennen D, Martens M. *A web-based workflow
@@ -66,6 +68,7 @@ python Results/tables/make_tables.py            # Tables 1–4, S1–S3
 
 ## Related records
 
+- This repository: doi:[10.5281/zenodo.25690880](https://doi.org/10.5281/zenodo.25690880) (all versions), doi:[10.5281/zenodo.25690881](https://doi.org/10.5281/zenodo.25690881) (v1.0.0)
 - molAOP Builder software: doi:[10.5281/zenodo.21914244](https://doi.org/10.5281/zenodo.21914244)
 - molAOP Analyser software: doi:[10.5281/zenodo.21914317](https://doi.org/10.5281/zenodo.21914317)
 - Curated KE → WikiPathways / GO / Reactome mappings: doi:[10.5281/zenodo.20184643](https://doi.org/10.5281/zenodo.20184643)
