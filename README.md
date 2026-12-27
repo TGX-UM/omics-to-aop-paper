@@ -74,6 +74,12 @@ python Results/tables/make_tables.py            # Tables 1–4, S1–S3
 - Curated KE → WikiPathways / GO / Reactome mappings: doi:[10.5281/zenodo.20184643](https://doi.org/10.5281/zenodo.20184643)
 - AOP 472 development: Barnes et al. (2025), *Toxicology* 515, 154162, doi:[10.1016/j.tox.2025.154162](https://doi.org/10.1016/j.tox.2025.154162)
 
+## Funding
+
+This work was supported by the Virtual Human Platform for Safety Assessment project (VHP4Safety, NWA
+1292.19.272), funded by the Netherlands Research Council (NWO), and by the ONTOX project, funded by
+the European Union's Horizon 2020 programme (grant agreement No. 963845).
+
 ## Licence
 
 Code is released under the MIT licence (`LICENSE`). Data, tables, figures and other results are

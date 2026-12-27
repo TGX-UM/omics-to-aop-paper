@@ -1,7 +1,7 @@
 {
   "title": "omics-to-aop-paper: analysis code and results for the AOP 472 transcriptomics case study",
   "upload_type": "dataset",
-  "description": "Analysis code, frozen molAOP Builder inputs (2026-07-23) and derived results for the AOP 472 case study mapping per-condition differential expression from ciPTEC cells exposed to cisplatin, carboplatin or oxaliplatin onto Key Events with the molAOP Builder and Analyser. Includes Analyser result tables, manuscript tables, the scripts that draw the figures, and an independent re-computation of the over-representation results. Input differential-expression tables are not included; raw data are in BioStudies S-ONTX72, S-ONTX73 and S-ONTX74.",
+  "description": "Analysis code, frozen molAOP Builder inputs (2026-07-23) and derived results for the AOP 472 case study mapping per-condition differential expression from ciPTEC cells exposed to cisplatin, carboplatin or oxaliplatin onto Key Events with the molAOP Builder and Analyser. Includes Analyser result tables, manuscript tables, the scripts that draw the figures, and an independent re-computation of the over-representation results. Input differential-expression tables are not included; raw data are in BioStudies S-ONTX72, S-ONTX73 and S-ONTX74. Funding: VHP4Safety (NWA 1292.19.272), funded by the Netherlands Research Council (NWO), and ONTOX, funded by the European Union's Horizon 2020 programme (grant agreement No. 963845).",
   "creators": [
     {"name": "Lodhi, Saad", "affiliation": "Maastricht University", "orcid": "0009-0007-8645-2401"},
     {"name": "Boereboom, Floor", "affiliation": "Maastricht University"},
